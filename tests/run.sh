@@ -1,0 +1,1 @@
+python src/test.txt src/binary.bin --test
