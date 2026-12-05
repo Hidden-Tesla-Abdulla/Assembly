@@ -1,1 +1,1 @@
-python src/test.txt src/binary.bin --test
+python src/assembly.py src/test.txt src/binary.bin --test
